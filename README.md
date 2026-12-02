@@ -76,3 +76,15 @@ Dodatek dodaje na wstążce zakładkę **MWG Toolbox** podzieloną na trzy sekcj
 ## ⚙️ Wymagania
 
 * Microsoft Excel dla Windows (Excel 2010 lub nowszy / Microsoft 365) z włączoną obsługą makr VBA.
+
+
+######
+
+License
+
+This project is proprietary software.
+
+Copyright (c) 2026 Mateusz Wiercigroch.
+All Rights Reserved.
+
+No permission is granted to copy, modify, distribute, or commercially use the source code without prior written consent.

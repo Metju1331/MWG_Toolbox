@@ -38,6 +38,7 @@ The add-in adds a **MWG Toolbox** tab to the Excel Ribbon, organized into three 
 
 * Microsoft Excel for Windows (Excel 2010 or newer / Microsoft 365) with VBA macros enabled.
 
+Detailed instruction -> [MWG_Toolbox_User_Guide_EN](https://1drv.ms/b/c/fe001e48d575c458/IQBAyx3cYxU6SJ8oDr59JGkfAcsCqfD2LNtDfiBPKh3V_XM?e=yYumHw)
 ---
 ---
 
@@ -77,6 +78,7 @@ Dodatek dodaje na wstążce zakładkę **MWG Toolbox** podzieloną na trzy sekcj
 
 * Microsoft Excel dla Windows (Excel 2010 lub nowszy / Microsoft 365) z włączoną obsługą makr VBA.
 
+**Szczegółowa instrukcja po angielsku** -> [MWG_Toolbox_User_Guide_EN](https://1drv.ms/b/c/fe001e48d575c458/IQBAyx3cYxU6SJ8oDr59JGkfAcsCqfD2LNtDfiBPKh3V_XM?e=yYumHw)
 
 ######
 

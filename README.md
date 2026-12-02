@@ -9,17 +9,16 @@
 The add-in adds a **MWG Toolbox** tab to the Excel Ribbon, organized into three groups:
 
 ### 1. NAV_BC_functions
-* **VAT register_BC** (`Rejestr_BC_KSeF`) – tools supporting VAT register handling and data preparation for Microsoft Dynamics NAV / Business Central and KSeF.
-
+* **VAT register_BC** – tools supporting VAT register handling and data preparation for Microsoft Dynamics NAV / Business Central.
 ### 2. MWG_Toolbox_Functions
-* **Kursy walut NBP** (`Import_kursów_NBP`) – imports exchange rates directly from the National Bank of Poland (NBP).
-* **Sheets list** (`GenerujSpisTresciRibbon`) – generates an organized list of worksheets in the active workbook.
-* **Formatting Check Numbers** (`Red_Green`) – opens an interactive dialog box (**UserForm**) to apply conditional formatting to the active cell based on a custom numeric range (`Min` and `Max` values) with an optional **Bold** font toggle:
+* **Kursy walut NBP** – imports exchange rates directly from the National Bank of Poland (NBP).
+* **Sheets list** – generates an organized list of worksheets in the active workbook.
+* **Formatting Check Numbers** – opens an interactive dialog box (**UserForm**) to apply conditional formatting to the active cell based on a custom numeric range (`Min` and `Max` values) with an optional **Bold** font toggle:
   * **Within range `[Min, Max]`**: applies light green font (`RGB(0, 176, 80)`), *italic*, and optional **bold**.
   * **Outside range**: applies light red font (`RGB(255, 0, 0)`), *italic*, and optional **bold**.
 
 ### 3. Toolbox Assistance
-* **Functions_summary** (`Show_MWG_Toolbox`) – displays a help summary of available add-in tools.
+* **Functions_summary** – displays a help summary of available add-in tools.
 
 ---
 
@@ -53,15 +52,15 @@ Detailed instruction -> [MWG_Toolbox_User_Guide_EN](https://1drv.ms/b/c/fe001e48
 Dodatek dodaje na wstążce zakładkę **MWG Toolbox** podzieloną na trzy sekcje:
 
 ### 1. NAV_BC_functions
-* **VAT register_BC** (`Rejestr_BC_KSeF`) – obsługa rejestru VAT oraz przygotowanie danych pod Microsoft Dynamics NAV / Business Central i KSeF.
+* **VAT register_BC** – obsługa rejestru VAT oraz przygotowanie danych pod Microsoft Dynamics NAV / Business Central.
 
 ### 2. MWG_Toolbox_Functions
-* **Kursy walut NBP** (`Import_kursów_NBP`) – pobieranie kursów walut z NBP bezpośrednio do arkusza.
-* **Sheets list** (`GenerujSpisTresciRibbon`) – generowanie listy arkuszy w bieżącym skoroszycie.
-* **Formatting Check Numbers** (`Red_Green`) – okno dialogowe (**UserForm**) do ustawiania formatowania warunkowego aktywnej komórki na podstawie podanego przedziału (`Min`–`Max`) oraz opcji pogrubienia (**Bold**): zielona kursywa wewnątrz przedziału, czerwona kursywa poza nim.
+* **Kursy walut NBP** – pobieranie kursów walut z NBP bezpośrednio do arkusza.
+* **Sheets list** – generowanie listy arkuszy w bieżącym skoroszycie.
+* **Formatting Check Numbers** – okno dialogowe (**UserForm**) do ustawiania formatowania warunkowego aktywnej komórki na podstawie podanego przedziału (`Min`–`Max`) oraz opcji pogrubienia (**Bold**): zielona kursywa wewnątrz przedziału, czerwona kursywa poza nim.
 
 ### 3. Toolbox Assistance
-* **Functions_summary** (`Show_MWG_Toolbox`) – wyświetla podsumowanie i opis dostępnych funkcji dodatku.
+* **Functions_summary** – wyświetla podsumowanie i opis dostępnych funkcji dodatku.
 
 ---
 

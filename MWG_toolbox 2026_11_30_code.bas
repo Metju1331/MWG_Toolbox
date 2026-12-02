@@ -559,7 +559,7 @@ Sub Red_Green_check()
     
     rng.FormatConditions.Delete
     
-    ' Rule 1: Cell value between MinValue and MaxValue -> dark green + italic (+ optional bold)
+    ' Rule 1: Cell value between MinValue and MaxValue -> green + italic (+ optional bold)
     Set fcBetween = rng.FormatConditions.Add( _
         Type:=xlCellValue, _
         Operator:=xlBetween, _
@@ -567,7 +567,7 @@ Sub Red_Green_check()
         Formula2:=f2)
     
     With fcBetween.Font
-        .Color = RGB(0, 100, 0)
+        .Color = RGB(0, 176, 80)
         .Italic = True
         .Bold = frm.UseBold
     End With
@@ -580,7 +580,7 @@ Sub Red_Green_check()
         Formula2:=f2)
     
     With fcNotBetween.Font
-        .Color = RGB(200, 0, 0)
+        .Color = RGB(255, 0, 0)
         .Italic = True
         .Bold = frm.UseBold
     End With

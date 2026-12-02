@@ -24,6 +24,15 @@ Sub Show_MWG_Toolbox(control As IRibbonControl)
 Call Show_MWG_Toolbox_help
 End Sub
 
+'Callback for Button6 onAction
+Sub Open_PL_Instructions(control As IRibbonControl)
+Call PL_Instructions
+End Sub
+
+'Callback for Button7 onAction
+Sub Open_GitHub_Repo(control As IRibbonControl)
+Call GitHub_Repo
+End Sub
 
 Sub Kursy_NBP()
 
@@ -608,3 +617,10 @@ Sub Show_MWG_Toolbox_help()
     MsgBox msg, vbInformation, "MWG Toolbox - Help"
 End Sub
 
+Public Sub PL_Instructions()
+    ThisWorkbook.FollowHyperlink "https://1drv.ms/b/c/fe001e48d575c458/IQBAyx3cYxU6SJ8oDr59JGkfAcsCqfD2LNtDfiBPKh3V_XM?e=yYumHw"
+End Sub
+
+Public Sub GitHub_Repo()
+    ThisWorkbook.FollowHyperlink "https://github.com/Metju1331/MWG_Toolbox"
+End Sub
